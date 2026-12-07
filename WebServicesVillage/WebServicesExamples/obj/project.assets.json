@@ -105,11 +105,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+      "projectUniqueName": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
       "projectName": "WebServicesExamples",
-      "projectPath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+      "projectPath": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
       "packagesPath": "C:\\Users\\Etudiant1\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\obj\\",
+      "outputPath": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -124,7 +124,6 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
