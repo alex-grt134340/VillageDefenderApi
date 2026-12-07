@@ -1,5 +1,5 @@
 /* Creating the database */
-CREATE DATABASE  IF NOT EXISTS `villagedefender2`;
+CREATE DATABASE  IF NOT EXISTS `villagedefender`;
 USE `villagedefender`;
 
 /* Deleting all existing data table*/

@@ -21,7 +21,7 @@ namespace WebServicesExamples.Controllers
         }
 
         [HttpGet]
-        [Route("GetBuildingByBuildingId/{buildingId}")]
+        [Route("GetBuildingById/{buildingId}")]
         public IActionResult GetBuildingById(int buildingId)
         {
             Building result = BuildingDAO.Instance.GetBuildingById(buildingId);

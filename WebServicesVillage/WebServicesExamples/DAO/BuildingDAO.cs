@@ -61,7 +61,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO village(Id, IdVillage) VALUES (@Id,@IdVillage)";
+                cmd.CommandText = "INSERT INTO buildings(Id, IdVillage) VALUES (@Id,@IdVillage)";
                 cmd.Parameters.AddWithValue("@Id", villageId);
                 cmd.Parameters.AddWithValue("@IdVillage", buildingId);
 
@@ -77,7 +77,7 @@ namespace WebServicesExamples.DAO
             return true;
         }
 
-        // GET VILLAGE BY ID 
+        // GET building BY ID 
         public Building GetBuildingById(int buildingId)
         {
             Building result = null;
@@ -85,7 +85,7 @@ namespace WebServicesExamples.DAO
             {
                 string query =
                     "Select Id, IdVillage, Type,Hp, Position " +
-                    "from building " +
+                    "from buildings " +
                     "where id = @Id";
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
@@ -120,7 +120,7 @@ namespace WebServicesExamples.DAO
             return result;
         }
 
-        // GET building LIST (la liste de tous les buildings avec leur nom)
+        // GET building LIST (la liste de tous les buildings)
         public List<Building> GetBuildingList()
         {
             List<Building> result = new List<Building>();
@@ -131,7 +131,7 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
 
                 cmd.CommandText = "SELECT Id, IdVillage, Type, Hp, Position " +
-                    "FROM building ";
+                    "FROM buildings ";
                 using (MySqlDataReader reader = cmd.ExecuteReader())
                 {
                     try
@@ -172,7 +172,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
-                    "UPDATE building " +
+                    "UPDATE buildings " +
                     "SET IdVillage = @IdVillage , Type = @Type , Hp = @Hp , Position = @Position " +
                     "WHERE Id = @Id";
 
@@ -202,7 +202,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
-                    "Delete From building " +
+                    "Delete From buildings " +
                     "WHERE Id = @buildingId";
 
                 cmd.Parameters.AddWithValue("@buildingId", buildingId);

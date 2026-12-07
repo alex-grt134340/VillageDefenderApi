@@ -35,7 +35,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO players_villages(Id,IdPlayer,Name,Robustesse,Position,Type) VALUES (@Id,@IdPlayer,@Name,@Robustesse,@Position,@Type)";
+                cmd.CommandText = "INSERT INTO villages(Id,IdPlayer,Name,Robustesse,Position,Type) VALUES (@Id,@IdPlayer,@Name,@Robustesse,@Position,@Type)";
                 cmd.Parameters.AddWithValue("@Id", village.Id);
                 cmd.Parameters.AddWithValue("@IdPlayer", village.IdPlayer);
                 cmd.Parameters.AddWithValue("@Name", village.Name);
@@ -52,7 +52,7 @@ namespace WebServicesExamples.DAO
             return true;
         }
 
-        // ADD VILLAGE FOR PLAYER (un joueur obtient un village -> ajout dans la table players_villages)
+        // ADD VILLAGE FOR PLAYER (un joueur obtient un village -> ajout dans la table villages)
         public bool AddVillageForPlayer(int villageId, int playerId)
         {
             try
@@ -60,7 +60,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO players_villages(Id, IdPlayer) VALUES (@Id,@IdPlayer)";
+                cmd.CommandText = "INSERT INTO villages(Id, IdPlayer) VALUES (@Id,@IdPlayer)";
                 cmd.Parameters.AddWithValue("@Id", villageId);
                 cmd.Parameters.AddWithValue("@IdPlayer", playerId);
 
@@ -84,7 +84,7 @@ namespace WebServicesExamples.DAO
             {
                 string query =
                     "Select Id, Name, IdPlayer, Robustesse, Position, Type " +
-                    "from players_villages " +
+                    "from villages " +
                     "where id = @Id";
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
@@ -128,7 +128,7 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
 
                 cmd.CommandText = "SELECT Id, Name, IdPlayer, Robustesse, Position, Type " +
-                    "FROM players_villages ";
+                    "FROM villages ";
                 using (MySqlDataReader reader = cmd.ExecuteReader())
                 {
                     try
@@ -167,7 +167,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
-                    "UPDATE players_villages " +
+                    "UPDATE villages " +
                     "SET Id = @Id , Name = @Name , IdPlayer = @IdPlayer , Robustesse = @Robustesse , Position = @Position , Type = @Type " +
                     "WHERE id = @Id";
 
@@ -195,7 +195,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
-                    "Delete From players_villages " +
+                    "Delete From villages " +
                     "WHERE id = @villageId";
 
                 cmd.Parameters.AddWithValue("@villageId", villageId);
