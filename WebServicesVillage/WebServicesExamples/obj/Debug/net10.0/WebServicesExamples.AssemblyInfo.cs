@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebServicesExamples")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c490c194a18fb5ef4152934a753d90ebc22d6b3d")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebServicesExamples")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebServicesExamples")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

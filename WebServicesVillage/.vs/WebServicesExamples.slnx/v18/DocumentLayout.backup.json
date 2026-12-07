@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\models\\village.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\models\\village.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -21,18 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\dao\\villagedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\dao\\villagedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\models\\village.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\models\\village.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\desktop\\webservicesvillage\\webservicesexamples\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +46,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "Building.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Models\\Building.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\Models\\Building.cs",
@@ -60,7 +60,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "Village.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Models\\Village.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\Models\\Village.cs",
@@ -74,7 +74,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "VillageController.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Controllers\\VillageController.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\Controllers\\VillageController.cs",
@@ -90,17 +90,17 @@
         },
         {
           "DockedWidth": 223,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Error.cshtml",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "WebServicesExamples\\Views\\Shared\\Error.cshtml",
-              "ToolTip": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Views\\Shared\\Error.cshtml*",
-              "RelativeToolTip": "WebServicesExamples\\Views\\Shared\\Error.cshtml*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "WebServicesExamples\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-07T10:09:37.91Z",
               "EditorCaption": "",
@@ -122,7 +122,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\Models\\ErrorViewModel.cs",
@@ -136,7 +136,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "WebServicesExamples\\Views\\_ViewImports.cshtml",
@@ -150,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "VillageDAO.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\DAO\\VillageDAO.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\DAO\\VillageDAO.cs",

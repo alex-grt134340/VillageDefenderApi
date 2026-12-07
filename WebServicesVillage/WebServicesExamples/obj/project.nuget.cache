@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "4/0aDKlWtJY=",
+  "dgSpecHash": "WxrrCYalF8U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+  "projectFilePath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Etudiant1\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.2-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.2-preview.1.nupkg.sha512"
   ],

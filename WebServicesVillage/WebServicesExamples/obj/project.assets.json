@@ -105,11 +105,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+      "projectUniqueName": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
       "projectName": "WebServicesExamples",
-      "projectPath": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+      "projectPath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
       "packagesPath": "C:\\Users\\Etudiant1\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Etudiant1\\Desktop\\WebServicesVillage\\WebServicesExamples\\obj\\",
+      "outputPath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
