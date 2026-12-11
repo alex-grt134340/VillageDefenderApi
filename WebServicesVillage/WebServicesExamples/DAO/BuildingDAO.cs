@@ -34,7 +34,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO buildings(Id,IdVillage,Type,Hp,PositionX, PositionY) VALUES (@Id,@IdVillage,@Type,@Hp,@PositionX, @PositionY)";
+                cmd.CommandText = "INSERT INTO buildings(Id, IdVillage, Type, Hp, PositionX, PositionY) VALUES (@Id,@IdVillage,@Type,@Hp,@PositionX, @PositionY)";
                 
                 cmd.Parameters.AddWithValue("@Id", building.Id);
                 cmd.Parameters.AddWithValue("@IdVillage", building.IdVillage);

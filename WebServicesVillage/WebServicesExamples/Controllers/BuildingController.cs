@@ -56,6 +56,5 @@ namespace WebServicesExamples.Controllers
         {
             return BuildingDAO.Instance.DeleteBuildingWithId(buildingId);
         }
-
     }
 }
