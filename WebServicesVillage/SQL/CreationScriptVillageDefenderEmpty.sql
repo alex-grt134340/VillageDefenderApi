@@ -13,7 +13,7 @@ DROP TABLE IF EXISTS `players`;
 
 /* Creating the player table */
 CREATE TABLE `players` (
-  `id` int NOT NULL,
+  `id` int NOT NULL AUTO_INCREMENT,
   `name` varchar(45) NOT NULL,
   `password` varchar(128) NOT NULL,
   PRIMARY KEY (`id`),
@@ -22,9 +22,10 @@ CREATE TABLE `players` (
 
 /* Creating the village table */
 CREATE TABLE `villages` (
-  `id` int NOT NULL,
+  `id` int NOT NULL AUTO_INCREMENT,
   `name` varchar(90) DEFAULT NULL,
   `id_player` int NOT NULL,
+  `lastConnexion` DATETIME NULL,
   PRIMARY KEY (`id`),
   KEY `fk_villages_player_id_idx` (`id_player`),
   CONSTRAINT `fk_villages_player_id` FOREIGN KEY (`id_player`) REFERENCES `players` (`id`) ON DELETE CASCADE
@@ -32,7 +33,7 @@ CREATE TABLE `villages` (
 
 /* Creating the buildings table */
 CREATE TABLE `buildings` (
-  `id` int NOT NULL,
+  `id` int NOT NULL AUTO_INCREMENT,
   `id_village` int NOT NULL,
   `type` varchar(45) NOT NULL,
   `hp` int DEFAULT NULL,
@@ -45,7 +46,7 @@ CREATE TABLE `buildings` (
 
 /* Creating the Score table */
 CREATE TABLE `scores` (
-  `id` int NOT NULL,
+  `id` int NOT NULL AUTO_INCREMENT,
   `value` int NOT NULL,
   `id_player` int NOT NULL,
   PRIMARY KEY (`id`),
@@ -55,7 +56,7 @@ CREATE TABLE `scores` (
 
 /* Creating the Resources table */
 CREATE TABLE `resources` (
-  `id` int NOT NULL,
+  `id` int NOT NULL AUTO_INCREMENT,
   `name` varchar(45) DEFAULT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
