@@ -105,11 +105,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+      "projectUniqueName": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
       "projectName": "WebServicesExamples",
-      "projectPath": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+      "projectPath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
       "packagesPath": "C:\\Users\\Etudiant1\\.nuget\\packages\\",
-      "outputPath": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\obj\\",
+      "outputPath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -124,6 +124,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -174,7 +175,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

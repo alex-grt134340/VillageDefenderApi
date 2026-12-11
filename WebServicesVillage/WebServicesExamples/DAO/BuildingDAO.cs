@@ -34,12 +34,14 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO buildings(Id,IdVillage,Type,Hp,Position) VALUES (@Id,@IdVillage,@Type,@Hp,@Position)";
+                cmd.CommandText = "INSERT INTO buildings(Id, IdVillage, Type, Hp, PositionX, PositionY) VALUES (@Id,@IdVillage,@Type,@Hp,@PositionX, @PositionY)";
+                
                 cmd.Parameters.AddWithValue("@Id", building.Id);
                 cmd.Parameters.AddWithValue("@IdVillage", building.IdVillage);
                 cmd.Parameters.AddWithValue("@Type", building.Type);
                 cmd.Parameters.AddWithValue("@Hp", building.hp);
-                cmd.Parameters.AddWithValue("@Position", building.Position);
+                cmd.Parameters.AddWithValue("@PositionX", building.positionX);
+                cmd.Parameters.AddWithValue("@PositionY", building.positionY);
 
                 cmd.ExecuteNonQuery();
                 this.connection.Close();
@@ -53,38 +55,15 @@ namespace WebServicesExamples.DAO
             return true;
         }
 
-        // ADD building FOR village (un village obtient un building -> ajout dans la table village)
-        public bool AddBuildingForVillage(int villageId, int buildingId)
-        {
-            try
-            {
-                this.connection.Open();
-                MySqlCommand cmd = this.connection.CreateCommand();
-
-                cmd.CommandText = "INSERT INTO buildings(Id, IdVillage) VALUES (@Id,@IdVillage)";
-                cmd.Parameters.AddWithValue("@Id", villageId);
-                cmd.Parameters.AddWithValue("@IdVillage", buildingId);
-
-                cmd.ExecuteNonQuery();
-                this.connection.Close();
-            }
-            catch (Exception ex)
-            {
-                System.Diagnostics.Debug.WriteLine("failed to add a new building in village");
-                this.connection.Close();
-                return false;
-            }
-            return true;
-        }
-
         // GET building BY ID 
+        
         public Building GetBuildingById(int buildingId)
         {
             Building result = null;
             try
             {
                 string query =
-                    "Select Id, IdVillage, Type,Hp, Position " +
+                    "Select Id, IdVillage, Type,Hp, PositionX, PositionY " +
                     "from buildings " +
                     "where id = @Id";
 
@@ -103,7 +82,8 @@ namespace WebServicesExamples.DAO
                             result.IdVillage = reader.GetInt32(1);
                             //result.Type = reader.GetString(2);
                             result.hp = reader.GetInt32(3);
-                            //result.Position = reader.GetString(4);
+                            result.positionX = reader.GetInt32(4);
+                            result.positionY = reader.GetInt32(5);
                         }
                     }
                     catch
@@ -173,14 +153,15 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE buildings " +
-                    "SET IdVillage = @IdVillage , Type = @Type , Hp = @Hp , Position = @Position " +
+                    "SET IdVillage = @IdVillage , Type = @Type , Hp = @Hp , PositionX = @PositionX, PositionY = @PositionY " +
                     "WHERE Id = @Id";
 
                 cmd.Parameters.AddWithValue("@Id", building.Id);
                 cmd.Parameters.AddWithValue("@IdVillage", building.IdVillage);
                 cmd.Parameters.AddWithValue("@Type", building.Type);
                 cmd.Parameters.AddWithValue("@Hp", building.hp);
-                cmd.Parameters.AddWithValue("@Position", building.Position);
+                cmd.Parameters.AddWithValue("@PositionX", building.positionX);
+                cmd.Parameters.AddWithValue("@PositionY", building.positionY);
 
                 cmd.ExecuteNonQuery();
 
@@ -193,7 +174,6 @@ namespace WebServicesExamples.DAO
                 return false;
             }
         }
-
 
         public bool DeleteBuildingWithId(int buildingId)
         {

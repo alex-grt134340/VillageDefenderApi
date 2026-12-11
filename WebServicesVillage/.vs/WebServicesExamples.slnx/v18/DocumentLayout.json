@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\controllers\\buildingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\controllers\\buildingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\dao\\buildingdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\dao\\buildingdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\controllers\\villagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\dao\\villagedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -21,6 +17,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\dao\\buildingdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|solutionrelative:webservicesexamples\\dao\\buildingdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A940F15B-FC09-13C4-3591-D861221B156D}|WebServicesExamples\\WebServicesExamples.csproj|c:\\users\\etudiant1\\documents\\github\\villagedefenderapi\\webservicesvillage\\webservicesexamples\\models\\village.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,20 +33,21 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 169,
-          "SelectedChildIndex": 3,
+          "DockedWidth": 207,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Building.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\Models\\Building.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\Models\\Building.cs",
               "ToolTip": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\Models\\Building.cs",
               "RelativeToolTip": "WebServicesExamples\\Models\\Building.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T09:50:34.188Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -57,20 +58,21 @@
               "RelativeDocumentMoniker": "WebServicesExamples\\Models\\Village.cs",
               "ToolTip": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\Models\\Village.cs",
               "RelativeToolTip": "WebServicesExamples\\Models\\Village.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T08:52:30.81Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "BuildingController.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\Controllers\\BuildingController.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\Controllers\\BuildingController.cs",
               "ToolTip": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\Controllers\\BuildingController.cs",
               "RelativeToolTip": "WebServicesExamples\\Controllers\\BuildingController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T10:52:28.312Z",
               "EditorCaption": "",
@@ -78,13 +80,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "VillageController.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\Controllers\\VillageController.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\Controllers\\VillageController.cs",
               "ToolTip": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\Controllers\\VillageController.cs",
               "RelativeToolTip": "WebServicesExamples\\Controllers\\VillageController.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAwwAkAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T09:00:32.538Z",
               "EditorCaption": "",
@@ -93,18 +95,18 @@
           ]
         },
         {
-          "DockedWidth": 231,
-          "SelectedChildIndex": 0,
+          "DockedWidth": 193,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "BuildingDAO.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\DAO\\BuildingDAO.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\DAO\\BuildingDAO.cs",
               "ToolTip": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\DAO\\BuildingDAO.cs",
               "RelativeToolTip": "WebServicesExamples\\DAO\\BuildingDAO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM0AAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCQAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T10:51:47.058Z",
               "EditorCaption": "",
@@ -112,13 +114,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "VillageDAO.cs",
               "DocumentMoniker": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\DAO\\VillageDAO.cs",
               "RelativeDocumentMoniker": "WebServicesExamples\\DAO\\VillageDAO.cs",
               "ToolTip": "C:\\Users\\Etudiant1\\Documents\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\DAO\\VillageDAO.cs",
               "RelativeToolTip": "WebServicesExamples\\DAO\\VillageDAO.cs",
-              "ViewState": "AgIAAKwAAAAAAAAAAAAYwMUAAAApAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T08:53:15.156Z",
               "EditorCaption": "",

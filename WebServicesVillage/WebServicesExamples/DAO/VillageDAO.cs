@@ -35,7 +35,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO villages(Id,IdPlayer,Name,Robustesse,Position,Type) VALUES (@Id,@IdPlayer,@Name,@Robustesse,@Position,@Type)";
+                cmd.CommandText = "INSERT INTO villages(Id,IdPlayer,Name) VALUES (@Id,@IdPlayer,@Name)";
                 cmd.Parameters.AddWithValue("@Id", village.Id);
                 cmd.Parameters.AddWithValue("@IdPlayer", village.IdPlayer);
                 cmd.Parameters.AddWithValue("@Name", village.Name);
@@ -46,30 +46,6 @@ namespace WebServicesExamples.DAO
             catch (Exception ex)
             {
                 System.Diagnostics.Debug.WriteLine("failed to add a new village");
-                this.connection.Close();
-                return false;
-            }
-            return true;
-        }
-
-        // ADD VILLAGE FOR PLAYER (un joueur obtient un village -> ajout dans la table villages)
-        public bool AddVillageForPlayer(int villageId, int playerId)
-        {
-            try
-            {
-                this.connection.Open();
-                MySqlCommand cmd = this.connection.CreateCommand();
-
-                cmd.CommandText = "INSERT INTO villages(Id, IdPlayer) VALUES (@Id,@IdPlayer)";
-                cmd.Parameters.AddWithValue("@Id", villageId);
-                cmd.Parameters.AddWithValue("@IdPlayer", playerId);
-
-                cmd.ExecuteNonQuery();
-                this.connection.Close();
-            }
-            catch (Exception ex)
-            {
-                System.Diagnostics.Debug.WriteLine("failed to add a new village in player");
                 this.connection.Close();
                 return false;
             }
