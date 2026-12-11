@@ -1,5 +1,4 @@
-﻿using System.Numerics;
-using System.Text.Json.Serialization;
+﻿using System.Text.Json.Serialization;
 
 namespace WebService.Models
 {
@@ -26,7 +25,9 @@ namespace WebService.Models
         public int hp;
 
         [JsonInclude]
-        public Vector2 Position;
+        public int positionX;
 
+        [JsonInclude]
+        public int positionY;
     }
 }

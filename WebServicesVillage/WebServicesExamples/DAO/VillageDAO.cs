@@ -52,30 +52,6 @@ namespace WebServicesExamples.DAO
             return true;
         }
 
-        // ADD VILLAGE FOR PLAYER (un joueur obtient un village -> ajout dans la table villages)
-        public bool AddVillageForPlayer(int villageId, int playerId)
-        {
-            try
-            {
-                this.connection.Open();
-                MySqlCommand cmd = this.connection.CreateCommand();
-
-                cmd.CommandText = "INSERT INTO villages(Id, IdPlayer) VALUES (@Id,@IdPlayer)";
-                cmd.Parameters.AddWithValue("@Id", villageId);
-                cmd.Parameters.AddWithValue("@IdPlayer", playerId);
-
-                cmd.ExecuteNonQuery();
-                this.connection.Close();
-            }
-            catch (Exception ex)
-            {
-                System.Diagnostics.Debug.WriteLine("failed to add a new village in player");
-                this.connection.Close();
-                return false;
-            }
-            return true;
-        }
-
         // GET VILLAGE BY ID 
         public Village GetVillageById(int villageId)
         {

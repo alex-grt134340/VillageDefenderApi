@@ -13,13 +13,6 @@ namespace WebServicesExamples.Controllers
             return VillageDAO.Instance.AddVillage(village);
         }
 
-        [HttpPost]
-        [Route("PostVillage/{villageId}&{playerId}")]
-        public bool AddVillageForPlayer(int villageId, int playerId)
-        {
-            return VillageDAO.Instance.AddVillageForPlayer(villageId, playerId);
-        }
-
         [HttpGet]
         [Route("GetVillageByVillageId/{villageId}")]
         public IActionResult GetVillageById(int villageId)
@@ -63,6 +56,5 @@ namespace WebServicesExamples.Controllers
         {
             return VillageDAO.Instance.DeleteVillageWithId(villageId);
         }
-
     }
 }

@@ -13,13 +13,6 @@ namespace WebServicesExamples.Controllers
             return BuildingDAO.Instance.AddBuilding(building);
         }
 
-        [HttpPost]
-        [Route("PostBuilding/{buildingId}&{villageId}")]
-        public bool AddBuildingForVillage(int buildingId, int villageId)
-        {
-            return BuildingDAO.Instance.AddBuildingForVillage(buildingId, villageId);
-        }
-
         [HttpGet]
         [Route("GetBuildingById/{buildingId}")]
         public IActionResult GetBuildingById(int buildingId)
