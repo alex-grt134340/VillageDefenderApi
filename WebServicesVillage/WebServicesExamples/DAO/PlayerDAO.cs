@@ -174,7 +174,7 @@ namespace WebServicesExamples.DAO
             }
         }
 
-        public bool UpdatePlayerPassword(string username, string password)
+        public bool UpdatePlayerPassword(string username, string oldPassword, string newPassword)
         {
             try
             {
@@ -183,10 +183,11 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE players " +
-                    "SET password = @password " +
-                    "WHERE username = @username";
+                    "SET password = @newPassword " +
+                    "WHERE username = @username AND password = @oldPassword";
                 cmd.Parameters.AddWithValue("@username", username);
-                cmd.Parameters.AddWithValue("@newName", password);
+                cmd.Parameters.AddWithValue("@oldPassword", oldPassword);
+                cmd.Parameters.AddWithValue("@newPassword", newPassword);
 
                 cmd.ExecuteNonQuery();
                 connection.Close();
