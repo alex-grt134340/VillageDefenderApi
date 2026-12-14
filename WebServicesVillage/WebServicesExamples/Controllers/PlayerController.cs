@@ -83,7 +83,7 @@ namespace WebServicesExamples.Controllers
             return NotFound();
         }
 
-        [HttpGet]
+        [HttpPost]
         [Route("/Login")]
         public IActionResult Login([FromBody] Player player)
         {
