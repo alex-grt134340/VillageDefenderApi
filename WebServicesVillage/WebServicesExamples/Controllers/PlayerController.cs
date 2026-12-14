@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿    using Microsoft.AspNetCore.Mvc;
 using System.Net;
 using WebServicesExamples.DAO;
 using WebServicesExamples.Models;
@@ -27,7 +27,7 @@ namespace WebServicesExamples.Controllers
 
         [HttpPost]
         [Route("/CreateAccount")]
-        public HttpResponseMessage CreateAccount([FromBody] Player player)
+        public IActionResult CreateAccount([FromBody] Player player)
         {
             HttpResponseMessage result;
             
@@ -55,6 +55,7 @@ namespace WebServicesExamples.Controllers
                 if (PlayerDAO.Instance.AddPlayer(player))
                 {
                     result = new HttpResponseMessage(HttpStatusCode.OK);
+                    return Ok(true);
                 }
                 else
                 {
@@ -63,7 +64,8 @@ namespace WebServicesExamples.Controllers
                 }
             }
 
-            return result;
+            return NotFound(false);
+            //return result;
         }
 
         //RESEARCH
@@ -95,7 +97,8 @@ namespace WebServicesExamples.Controllers
 
             if (found == null)
             {
-                return NotFound("This e-mail address or password isn't valid, please ensure your e-mail address or password is correct.");
+                return NotFound(found);
+                //return NotFound("This e-mail address or password isn't valid, please ensure your e-mail address or password is correct.");
             }
             else
             {
