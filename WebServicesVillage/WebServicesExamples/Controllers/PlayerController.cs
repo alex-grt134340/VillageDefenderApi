@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿    using Microsoft.AspNetCore.Mvc;
 using System.Net;
 using WebServicesExamples.DAO;
 using WebServicesExamples.Models;
@@ -27,7 +27,7 @@ namespace WebServicesExamples.Controllers
 
         [HttpPost]
         [Route("/CreateAccount")]
-        public HttpResponseMessage CreateAccount([FromBody] Player player)
+        public IActionResult CreateAccount([FromBody] Player player)
         {
             HttpResponseMessage result;
             
@@ -55,6 +55,7 @@ namespace WebServicesExamples.Controllers
                 if (PlayerDAO.Instance.AddPlayer(player))
                 {
                     result = new HttpResponseMessage(HttpStatusCode.OK);
+                    return Ok(true);
                 }
                 else
                 {
@@ -63,30 +64,29 @@ namespace WebServicesExamples.Controllers
                 }
             }
 
-            return result;
+            return NotFound(false);
+            //return result;
         }
 
         //RESEARCH
         [HttpGet]
         [Route("/GetPlayer")]
-        public Player GetPlayer([FromBody] string username)
+        public IActionResult GetPlayer([FromBody] string username)
         {
             Player? found = PlayerDAO.Instance.GetPlayerByUsername(username);
 
             if (found != null)
             {
-                return found;
+                return Ok(found);
             }
 
-            return new Player() { Id = 0 };
+            return NotFound();
         }
 
-        [HttpPost]
+        [HttpGet]
         [Route("/Login")]
-        public HttpResponseMessage Login([FromBody] Player player)
+        public IActionResult Login([FromBody] Player player)
         {
-            HttpResponseMessage result;
-
             player.Password += S1;
 
             string hashedPassword = ShaTool.GenerateSHA256String(player.Password);
@@ -97,32 +97,49 @@ namespace WebServicesExamples.Controllers
 
             if (found == null)
             {
-                result = new HttpResponseMessage(HttpStatusCode.Forbidden);
-                result.ReasonPhrase = "This e-mail address or password isn't valid, please ensure your e-mail address or password is correct.";
+                return NotFound(found);
+                //return NotFound("This e-mail address or password isn't valid, please ensure your e-mail address or password is correct.");
             }
             else
             {
-                result = new HttpResponseMessage(HttpStatusCode.OK);
-                result.ReasonPhrase = "Connected.";
-                // TODO data?
+                return Ok(found);
             }
-
-            return result;
         }
 
         //UPDATE
         [HttpPut]
         [Route("/PutPlayerName")]
-        public int PutPlayer([FromBody] List<string> data)
+        public int PutPlayerName([FromBody] List<string> data)
         {
             string oldName = data[0];
             string newName = data[1];
 
             Player? found = PlayerDAO.Instance.GetPlayerByUsername(oldName);
+            Player? nameTaken = PlayerDAO.Instance.GetPlayerByUsername(newName);
+
+            if (found != null && nameTaken != null)
+            {
+                return PlayerDAO.Instance.UpdatePlayerName(oldName, newName) ? 1 : 0;
+            }
+            else
+            {
+                return -1;
+            }
+        }
+
+        [HttpPut]
+        [Route("/PutPlayerPassword")]
+        public int PutPlayerPassword([FromBody] List<string> data)
+        {
+            string name = data[0];
+            string oldPassword = data[1];
+            string newPassword = data[1];
+
+            Player? found = PlayerDAO.Instance.GetPlayerByUsername(name);
 
             if (found != null)
             {
-                return PlayerDAO.Instance.UpdatePlayerName(oldName, newName) ? 1 : 0;
+                return PlayerDAO.Instance.UpdatePlayerPassword(name, oldPassword, newPassword) ? 1 : 0;
             }
             else
             {
@@ -133,7 +150,7 @@ namespace WebServicesExamples.Controllers
         //DELETE
         [HttpDelete]
         [Route("/DeletePlayer")]
-        public int DeletePlayer(string username)
+        public int DeletePlayer([FromBody] string username)
         {
             Player? found = PlayerDAO.Instance.GetPlayerByUsername(username);
 

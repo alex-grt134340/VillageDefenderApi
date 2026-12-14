@@ -7,7 +7,8 @@
         "ASPNETCORE_ENVIRONMENT": "Development"
       },
       "dotnetRunMessages": true,
-      "applicationUrl": "http://localhost:5132"
+      //TODO This was updated
+      "applicationUrl": "http://10.0.7.61:5132"
     },
     "Container (Dockerfile)": {
       "commandName": "Docker",
@@ -27,12 +28,13 @@
       }
     }
   },
+  //TODO Remove this
   "$schema": "https://json.schemastore.org/launchsettings.json",
   "iisSettings": {
     "windowsAuthentication": false,
     "anonymousAuthentication": true,
     "iisExpress": {
-      "applicationUrl": "http://localhost:51657/",
+      "applicationUrl": "http://10.0.7.61:44330/",
       "sslPort": 44330
     }
   }
