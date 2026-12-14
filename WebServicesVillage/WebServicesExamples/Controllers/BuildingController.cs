@@ -47,7 +47,7 @@ namespace WebServicesExamples.Controllers
         [Route("PutBuilding")]
         public bool UpdateBuilding([FromBody] Building building)
         {
-            return BuildingDAO.Instance.UpdateBuilding(building);
+            return BuildingDAO.Instance.UpdateHpBuilding(building);
         }
 
         [HttpDelete]

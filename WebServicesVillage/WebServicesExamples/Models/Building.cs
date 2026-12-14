@@ -13,9 +13,6 @@ namespace WebService.Models
     public class Building
     {
         [JsonInclude]
-        public int Id;
-
-        [JsonInclude]
         public int IdVillage;
 
         [JsonInclude]

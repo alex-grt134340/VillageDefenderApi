@@ -34,9 +34,8 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO buildings(Id, IdVillage, Type, Hp, PositionX, PositionY) VALUES (@Id,@IdVillage,@Type,@Hp,@PositionX, @PositionY)";
+                cmd.CommandText = "INSERT INTO buildings(IdVillage, Type, Hp, PositionX, PositionY) VALUES (@IdVillage,@Type,@Hp,@PositionX, @PositionY)";
                 
-                cmd.Parameters.AddWithValue("@Id", building.Id);
                 cmd.Parameters.AddWithValue("@IdVillage", building.IdVillage);
                 cmd.Parameters.AddWithValue("@Type", building.Type);
                 cmd.Parameters.AddWithValue("@Hp", building.hp);
@@ -77,13 +76,14 @@ namespace WebServicesExamples.DAO
                     {
                         while (reader.Read())
                         {
-                            result = new Building();
-                            result.Id = reader.GetInt32(0);
-                            result.IdVillage = reader.GetInt32(1);
-                            //result.Type = reader.GetString(2);
-                            result.hp = reader.GetInt32(3);
-                            result.positionX = reader.GetInt32(4);
-                            result.positionY = reader.GetInt32(5);
+                            result = new Building
+                            {
+                                IdVillage = reader.GetInt32(0),
+                                //Type = reader.GetString(1),
+                                hp = reader.GetInt32(2),
+                                positionX = reader.GetInt32(3),
+                                positionY = reader.GetInt32(4)
+                            };
                         }
                     }
                     catch
@@ -120,11 +120,11 @@ namespace WebServicesExamples.DAO
                         {
                             Building current = new Building();
 
-                            current.Id = reader.GetInt32(0);
-                            current.IdVillage = reader.GetInt32(1);
+                            current.IdVillage = reader.GetInt32(0);
                             //current.Type = reader.GetString(2);
-                            current.hp = reader.GetInt32(3);
-                            //current.Position = reader.GetString(4);
+                            current.hp = reader.GetInt32(2);
+                            current.positionX = reader.GetInt32(3);
+                            current.positionY = reader.GetInt32(4);
 
                             result.Add(current);
                         }
@@ -145,7 +145,7 @@ namespace WebServicesExamples.DAO
         }
 
         // UPDATE building
-        public bool UpdateBuilding(Building building)
+        public bool UpdateHpBuilding(Building building)
         {
             try
             {
@@ -153,15 +153,10 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE buildings " +
-                    "SET IdVillage = @IdVillage , Type = @Type , Hp = @Hp , PositionX = @PositionX, PositionY = @PositionY " +
-                    "WHERE Id = @Id";
+                    "SET Hp = @Hp" +
+                    "WHERE Hp = @Hp";
 
-                cmd.Parameters.AddWithValue("@Id", building.Id);
-                cmd.Parameters.AddWithValue("@IdVillage", building.IdVillage);
-                cmd.Parameters.AddWithValue("@Type", building.Type);
                 cmd.Parameters.AddWithValue("@Hp", building.hp);
-                cmd.Parameters.AddWithValue("@PositionX", building.positionX);
-                cmd.Parameters.AddWithValue("@PositionY", building.positionY);
 
                 cmd.ExecuteNonQuery();
 
@@ -170,7 +165,7 @@ namespace WebServicesExamples.DAO
             }
             catch (Exception ex)
             {
-                System.Diagnostics.Debug.WriteLine("fail to update Building with id: " + building.Id);
+                System.Diagnostics.Debug.WriteLine("fail to update Building with hp: " + building.hp);
                 return false;
             }
         }
