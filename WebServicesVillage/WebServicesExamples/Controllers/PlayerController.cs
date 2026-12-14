@@ -150,7 +150,7 @@ namespace WebServicesExamples.Controllers
         //DELETE
         [HttpDelete]
         [Route("/DeletePlayer")]
-        public int DeletePlayer(string username)
+        public int DeletePlayer([FromBody] string username)
         {
             Player? found = PlayerDAO.Instance.GetPlayerByUsername(username);
 

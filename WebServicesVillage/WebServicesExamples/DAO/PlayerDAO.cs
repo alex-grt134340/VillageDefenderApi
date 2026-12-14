@@ -26,7 +26,8 @@ namespace WebServicesExamples.DAO
         PlayerDAO()
         {
             //TODO Update here
-            string connectionString = "SERVER=localhost; DATABASE=video_game_db; UID=root; PASSWORD=root";
+            //string connectionString = "SERVER=localhost; DATABASE=video_game_db; UID=root; PASSWORD=root";
+            string connectionString = "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
             this.connection = new MySqlConnection(connectionString);
         }
 
@@ -40,7 +41,7 @@ namespace WebServicesExamples.DAO
 
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO players (username, password) VALUES (@username, @password)";
+                cmd.CommandText = "INSERT INTO players (name, password) VALUES (@username, @password)";
                 cmd.Parameters.AddWithValue("@username", player.Username);
                 cmd.Parameters.AddWithValue("@password", player.Password);
                 cmd.ExecuteNonQuery();
@@ -66,9 +67,9 @@ namespace WebServicesExamples.DAO
             try
             {
                 string query =
-                    "Select id, nickname " +
+                    "Select id, name " +
                     "from players " +
-                    "where username = @username";
+                    "where name = @username";
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
 
@@ -109,9 +110,9 @@ namespace WebServicesExamples.DAO
             try
             {
                 string query =
-                    "Select id, username " +
+                    "Select id, name " +
                     "from players " +
-                    "where username = @username AND password = @password";
+                    "where name = @username AND password = @password";
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
 
@@ -156,8 +157,8 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE players " +
-                    "SET username = @newName " +
-                    "WHERE username = @oldName";
+                    "SET name = @newName " +
+                    "WHERE name = @oldName";
                 cmd.Parameters.AddWithValue("@oldName", oldName);
                 cmd.Parameters.AddWithValue("@newName", newName);
 
@@ -184,7 +185,7 @@ namespace WebServicesExamples.DAO
                 cmd.CommandText =
                     "UPDATE players " +
                     "SET password = @newPassword " +
-                    "WHERE username = @username AND password = @oldPassword";
+                    "WHERE name = @username AND password = @oldPassword";
                 cmd.Parameters.AddWithValue("@username", username);
                 cmd.Parameters.AddWithValue("@oldPassword", oldPassword);
                 cmd.Parameters.AddWithValue("@newPassword", newPassword);
@@ -211,7 +212,7 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = connection.CreateCommand();
                 cmd.CommandText =
                     "Delete From players " +
-                    "WHERE username = @username";
+                    "WHERE name = @username";
                 cmd.Parameters.AddWithValue("@username", username);
                 cmd.ExecuteNonQuery();
                 connection.Close();
