@@ -27,7 +27,7 @@ namespace WebServicesExamples.Controllers
         //RESEARCH
         [HttpGet]
         [Route("/GetResourceId")]
-        public IActionResult GetPlayer([FromBody] string resource)
+        public IActionResult GetResourceId([FromBody] string resource)
         {
             uint? found = ResourcesDAO.Instance.GetResourceIdByName(resource);
 
