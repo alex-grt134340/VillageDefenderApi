@@ -72,7 +72,8 @@ namespace WebServicesExamples.Controllers
         }
 
         //RESEARCH
-        [HttpGet]
+        //Prof a dit de faire comme ca, (c'est deja le cas de le login du player)
+        [HttpPost]
         [Route("/GetPlayerResource")]
         public IActionResult GetPlayerResource([FromBody] PlayerResource playerResource)
         {
@@ -83,7 +84,7 @@ namespace WebServicesExamples.Controllers
                 return Ok(found);
             }
 
-            return NotFound();
+            return NotFound(found);
         }
 
         //UPDATE
