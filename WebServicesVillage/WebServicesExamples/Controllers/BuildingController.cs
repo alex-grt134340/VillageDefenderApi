@@ -29,10 +29,10 @@ namespace WebServicesExamples.Controllers
         }
 
         [HttpGet]
-        [Route("GetBuildingList")]
-        public IActionResult GetBuildingList()
+        [Route("GetBuildingsByVillageId/{villageId}")]
+        public IActionResult GetBuildingsByVillageId(int villageId)
         {
-            List<Building> result = BuildingDAO.Instance.GetBuildingList();
+            List<Building> result = BuildingDAO.Instance.GetBuildingsByVillageId(villageId);
             if (result == null)
             {
                 return NotFound();

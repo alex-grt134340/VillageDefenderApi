@@ -4,6 +4,7 @@ namespace WebService.Models
 {
     public enum BatType
     {
+        None = -1,
         House = 0,
         Shop = 1,
         Defense = 2,
@@ -12,6 +13,9 @@ namespace WebService.Models
 
     public class Building
     {
+        [JsonInclude]
+        public int Id;
+
         [JsonInclude]
         public int IdVillage;
 

@@ -23,7 +23,8 @@ namespace WebServicesExamples.DAO
 
         public BuildingDAO()
         {
-            string connectionString = "SERVER=localhost; DATABASE=video_game_db; UID=root; PASSWORD=root";
+            string connectionString = "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root";
+            //string connectionString = "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
             this.connection = new MySqlConnection(connectionString);
         }
 
@@ -78,11 +79,12 @@ namespace WebServicesExamples.DAO
                         {
                             result = new Building
                             {
-                                IdVillage = reader.GetInt32(0),
-                                //Type = reader.GetString(1),
-                                hp = reader.GetInt32(2),
-                                positionX = reader.GetInt32(3),
-                                positionY = reader.GetInt32(4)
+                                Id = reader.GetInt32(0),
+                                IdVillage = reader.GetInt32(1),
+                                Type = (BatType)reader.GetInt32(2),
+                                hp = reader.GetInt32(3),
+                                positionX = reader.GetInt32(4),
+                                positionY = reader.GetInt32(5)
                             };
                         }
                     }
@@ -96,51 +98,55 @@ namespace WebServicesExamples.DAO
             catch (Exception ex)
             {
                 System.Diagnostics.Debug.WriteLine("fail to create get building request for building id: " + buildingId);
+                this.connection.Close();
             }
             return result;
         }
 
-        // GET building LIST (la liste de tous les buildings)
-        public List<Building> GetBuildingList()
+        public List<Building> GetBuildingsByVillageId(int villageId)
         {
             List<Building> result = new List<Building>();
-
             try
             {
-                this.connection.Open();
-                MySqlCommand cmd = this.connection.CreateCommand();
+                string query =
+                    "SELECT Id, IdVillage, Type, Hp, PositionX, PositionY " +
+                    "FROM buildings " +
+                    "WHERE IdVillage = @IdVillage";
 
-                cmd.CommandText = "SELECT Id, IdVillage, Type, Hp, Position " +
-                    "FROM buildings ";
+                MySqlCommand cmd = new MySqlCommand(query, connection);
+                cmd.Parameters.AddWithValue("@IdVillage", villageId);
+                this.connection.Open();
+
                 using (MySqlDataReader reader = cmd.ExecuteReader())
                 {
                     try
                     {
                         while (reader.Read())
                         {
-                            Building current = new Building();
-
-                            current.IdVillage = reader.GetInt32(0);
-                            //current.Type = reader.GetString(2);
-                            current.hp = reader.GetInt32(2);
-                            current.positionX = reader.GetInt32(3);
-                            current.positionY = reader.GetInt32(4);
-
+                            Building current = new Building
+                            {
+                                Id = reader.GetInt32(0),
+                                IdVillage = reader.GetInt32(1),
+                                Type = (BatType)reader.GetInt32(2),
+                                hp = reader.GetInt32(3),
+                                positionX = reader.GetInt32(4),
+                                positionY = reader.GetInt32(5)
+                            };
                             result.Add(current);
                         }
                     }
                     catch
                     {
-
+                        System.Diagnostics.Debug.WriteLine("fail to get the buildings for village id: " + villageId + " from the DB");
                     }
                 }
                 this.connection.Close();
             }
-            catch (Exception e)
+            catch (Exception ex)
             {
+                System.Diagnostics.Debug.WriteLine("fail to create get buildings request for village id: " + villageId);
                 this.connection.Close();
             }
-
             return result;
         }
 
@@ -153,10 +159,11 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE buildings " +
-                    "SET Hp = @Hp" +
-                    "WHERE Hp = @Hp";
+                    "SET Hp = @Hp " +
+                    "WHERE Id = @Id";
 
                 cmd.Parameters.AddWithValue("@Hp", building.hp);
+                cmd.Parameters.AddWithValue("@Id", building.Id);
 
                 cmd.ExecuteNonQuery();
 
@@ -166,6 +173,7 @@ namespace WebServicesExamples.DAO
             catch (Exception ex)
             {
                 System.Diagnostics.Debug.WriteLine("fail to update Building with hp: " + building.hp);
+                this.connection.Close();
                 return false;
             }
         }

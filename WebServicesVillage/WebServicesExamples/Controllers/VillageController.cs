@@ -14,10 +14,10 @@ namespace WebServicesExamples.Controllers
         }
 
         [HttpGet]
-        [Route("GetVillageByVillageId/{villageId}")]
-        public IActionResult GetVillageById(int villageId)
+        [Route("GetVillageByVillageId/{playerId}")]
+        public IActionResult GetVillageById(int playerId)
         {
-            Village result = VillageDAO.Instance.GetVillageById(villageId);
+            Village result = VillageDAO.Instance.GetVillageById(playerId);
             if (result == null)
             {
                 return NotFound();

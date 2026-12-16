@@ -4,6 +4,9 @@ namespace WebService.Models
 {
     public class Village
     {
+        [JsonInclude] 
+        public int Id;
+
         [JsonInclude]
         public int IdPlayer;
 

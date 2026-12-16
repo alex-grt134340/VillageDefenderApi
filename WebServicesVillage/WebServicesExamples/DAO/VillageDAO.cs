@@ -24,7 +24,8 @@ namespace WebServicesExamples.DAO
 
         public VillageDAO()
         {
-            string connectionString = "SERVER=localhost; DATABASE=video_game_db; UID=root; PASSWORD=root";
+            string connectionString = "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root";
+            //string connectionString = "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
             this.connection = new MySqlConnection(connectionString);
         }
 
@@ -59,14 +60,13 @@ namespace WebServicesExamples.DAO
             try
             {
                 string query =
-                    "SELECT Name, IdPlayer" +
-                    "FROM villages "
-                   + "INNER JOIN players on players.id = villages.IdPlayer "
-                   + "WHERE players.id = @playerId";
+                    "SELECT Id, Name, IdPlayer " +
+                    "FROM villages " +
+                    "WHERE IdPlayer = @playerId";
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
-                cmd.Parameters.AddWithValue("@IdPlayer", playerId);
-                connection.Open();
+                cmd.Parameters.AddWithValue("@playerId", playerId);
+                this.connection.Open();
 
                 using (MySqlDataReader reader = cmd.ExecuteReader())
                 {
@@ -75,13 +75,14 @@ namespace WebServicesExamples.DAO
                         while (reader.Read())
                         {
                             result = new Village();
-                            result.IdPlayer = playerId;
-                            result.Name = reader.GetString(2);
+                            result.Id = reader.GetInt32(0);
+                            result.Name = reader.GetString(1);
+                            result.IdPlayer = reader.GetInt32(2);
                         }
                     }
                     catch
                     {
-                        System.Diagnostics.Debug.WriteLine("fail to get the player with id: " + playerId + " from the DB");
+                        System.Diagnostics.Debug.WriteLine("fail to get the village for player id: " + playerId + " from the DB");
                     }
                 }
                 this.connection.Close();
@@ -103,12 +104,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "SELECT Name, IdPlayer" +
-                    "FROM villages "
-                   + "INNER JOIN players on players.id = villages.IdPlayer "
-                   + "WHERE players.id = @playerId";
-
-
+                cmd.CommandText = "SELECT Id, Name, IdPlayer FROM villages";
 
                 using (MySqlDataReader reader = cmd.ExecuteReader())
                 {
@@ -118,6 +114,7 @@ namespace WebServicesExamples.DAO
                         {
                             Village current = new Village();
 
+                            current.Id = reader.GetInt32(0);
                             current.Name = reader.GetString(1);
                             current.IdPlayer = reader.GetInt32(2);
 
@@ -148,7 +145,7 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE villages " +
-                    "SET Name = @Name" +
+                    "SET Name = @Name " +
                     "WHERE IdPlayer = @IdPlayer";
 
                 cmd.Parameters.AddWithValue("@Name", village.Name);

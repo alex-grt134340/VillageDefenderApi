@@ -26,8 +26,8 @@ namespace WebServicesExamples.DAO
         PlayerDAO()
         {
             //TODO Update here
-            //string connectionString = "SERVER=localhost; DATABASE=video_game_db; UID=root; PASSWORD=root";
-            string connectionString = "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
+            string connectionString = "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root";
+            //string connectionString = "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
             this.connection = new MySqlConnection(connectionString);
         }
 

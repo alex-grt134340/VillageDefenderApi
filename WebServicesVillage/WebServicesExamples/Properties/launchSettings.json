@@ -8,7 +8,8 @@
       },
       "dotnetRunMessages": true,
       //TODO This was updated
-      "applicationUrl": "http://10.0.7.61:5132"
+      //"applicationUrl": "http://10.0.7.61:5132"
+      "applicationUrl": "http://localhost:5132"
     },
     "Container (Dockerfile)": {
       "commandName": "Docker",
@@ -34,7 +35,8 @@
     "windowsAuthentication": false,
     "anonymousAuthentication": true,
     "iisExpress": {
-      "applicationUrl": "http://10.0.7.61:44330/",
+      //"applicationUrl": "http://10.0.7.61:44330/",
+      "applicationUrl": "http://localhost:44330",
       "sslPort": 44330
     }
   }
