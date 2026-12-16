@@ -35,13 +35,14 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO buildings(IdVillage, Type, Hp, PositionX, PositionY) VALUES (@IdVillage,@Type,@Hp,@PositionX, @PositionY)";
-                
+                cmd.CommandText = "INSERT INTO buildings(id_village, type, hp, pos_x, pos_y) VALUES (@IdVillage, @Type, @Hp, @PositionX, @PositionY)";
+
                 cmd.Parameters.AddWithValue("@IdVillage", building.IdVillage);
-                cmd.Parameters.AddWithValue("@Type", building.Type);
+                cmd.Parameters.AddWithValue("@Type", building.Type.ToString());
                 cmd.Parameters.AddWithValue("@Hp", building.hp);
                 cmd.Parameters.AddWithValue("@PositionX", building.positionX);
                 cmd.Parameters.AddWithValue("@PositionY", building.positionY);
+
 
                 cmd.ExecuteNonQuery();
                 this.connection.Close();
@@ -63,9 +64,10 @@ namespace WebServicesExamples.DAO
             try
             {
                 string query =
-                    "Select Id, IdVillage, Type,Hp, PositionX, PositionY " +
-                    "from buildings " +
-                    "where id = @Id";
+                    "SELECT id, id_village, type, hp, pos_x, pos_y " +
+                    "FROM buildings " +
+                    "WHERE id = @Id";
+
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
                 cmd.Parameters.AddWithValue("@Id", buildingId);
@@ -81,7 +83,7 @@ namespace WebServicesExamples.DAO
                             {
                                 Id = reader.GetInt32(0),
                                 IdVillage = reader.GetInt32(1),
-                                Type = (BatType)reader.GetInt32(2),
+                                Type = Enum.Parse<BatType>(reader.GetString(2)),
                                 hp = reader.GetInt32(3),
                                 positionX = reader.GetInt32(4),
                                 positionY = reader.GetInt32(5)
@@ -109,9 +111,9 @@ namespace WebServicesExamples.DAO
             try
             {
                 string query =
-                    "SELECT Id, IdVillage, Type, Hp, PositionX, PositionY " +
+                    "SELECT id, id_village, type, hp, pos_x, pos_y " +
                     "FROM buildings " +
-                    "WHERE IdVillage = @IdVillage";
+                    "WHERE id_village = @IdVillage";
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
                 cmd.Parameters.AddWithValue("@IdVillage", villageId);
@@ -127,7 +129,7 @@ namespace WebServicesExamples.DAO
                             {
                                 Id = reader.GetInt32(0),
                                 IdVillage = reader.GetInt32(1),
-                                Type = (BatType)reader.GetInt32(2),
+                                Type = Enum.Parse<BatType>(reader.GetString(2)),
                                 hp = reader.GetInt32(3),
                                 positionX = reader.GetInt32(4),
                                 positionY = reader.GetInt32(5)
@@ -159,8 +161,9 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE buildings " +
-                    "SET Hp = @Hp " +
-                    "WHERE Id = @Id";
+                    "SET hp = @Hp " +
+                    "WHERE id = @Id";
+
 
                 cmd.Parameters.AddWithValue("@Hp", building.hp);
                 cmd.Parameters.AddWithValue("@Id", building.Id);
@@ -185,8 +188,8 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
-                    "Delete From buildings " +
-                    "WHERE Id = @buildingId";
+                    "DELETE FROM buildings " +
+                    "WHERE id = @buildingId";
 
                 cmd.Parameters.AddWithValue("@buildingId", buildingId);
                 cmd.ExecuteNonQuery();

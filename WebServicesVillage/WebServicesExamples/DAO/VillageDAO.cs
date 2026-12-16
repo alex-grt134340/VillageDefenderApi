@@ -37,7 +37,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "INSERT INTO villages(IdPlayer,Name) VALUES (@IdPlayer,@Name)";
+                cmd.CommandText = "INSERT INTO villages(id_player, name) VALUES (@IdPlayer, @Name)";
                 cmd.Parameters.AddWithValue("@IdPlayer", village.IdPlayer);
                 cmd.Parameters.AddWithValue("@Name", village.Name);
 
@@ -60,9 +60,10 @@ namespace WebServicesExamples.DAO
             try
             {
                 string query =
-                    "SELECT Id, Name, IdPlayer " +
+                    "SELECT id, name, id_player " +
                     "FROM villages " +
-                    "WHERE IdPlayer = @playerId";
+                    "WHERE id_player = @playerId";
+
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
                 cmd.Parameters.AddWithValue("@playerId", playerId);
@@ -104,7 +105,7 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
 
-                cmd.CommandText = "SELECT Id, Name, IdPlayer FROM villages";
+                cmd.CommandText = "SELECT id, name, id_player FROM villages";
 
                 using (MySqlDataReader reader = cmd.ExecuteReader())
                 {
@@ -121,9 +122,9 @@ namespace WebServicesExamples.DAO
                             result.Add(current);
                         }
                     }
-                    catch
+                    catch (Exception ex)
                     {
-
+                        Console.WriteLine("Erreur SQL : " + ex.Message);
                     }
                 }
                 this.connection.Close();
@@ -145,8 +146,8 @@ namespace WebServicesExamples.DAO
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
                     "UPDATE villages " +
-                    "SET Name = @Name " +
-                    "WHERE IdPlayer = @IdPlayer";
+                    "SET name = @Name " +
+                    "WHERE id_player = @IdPlayer";
 
                 cmd.Parameters.AddWithValue("@Name", village.Name);
                 cmd.Parameters.AddWithValue("@IdPlayer", village.IdPlayer);
@@ -171,8 +172,8 @@ namespace WebServicesExamples.DAO
                 this.connection.Open();
                 MySqlCommand cmd = this.connection.CreateCommand();
                 cmd.CommandText =
-                    "Delete From villages " +
-                    "WHERE IdPlayer = @IdPlayer";
+                    "DELETE FROM villages " +
+                    "WHERE id_player = @IdPlayer";
 
                 cmd.Parameters.AddWithValue("@IdPlayer", playerId);
                 cmd.ExecuteNonQuery();

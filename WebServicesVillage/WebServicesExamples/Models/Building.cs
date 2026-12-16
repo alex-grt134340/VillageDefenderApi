@@ -8,7 +8,8 @@ namespace WebService.Models
         House = 0,
         Shop = 1,
         Defense = 2,
-        Castle = 3
+        Forge = 3,
+        Chapel = 4
     }
 
     public class Building

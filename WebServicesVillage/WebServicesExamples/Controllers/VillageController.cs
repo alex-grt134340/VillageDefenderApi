@@ -14,7 +14,7 @@ namespace WebServicesExamples.Controllers
         }
 
         [HttpGet]
-        [Route("GetVillageByVillageId/{playerId}")]
+        [Route("GetVillageByPlayerId/{playerId}")]
         public IActionResult GetVillageById(int playerId)
         {
             Village result = VillageDAO.Instance.GetVillageById(playerId);
