@@ -98,7 +98,7 @@ namespace WebServicesExamples.DAO
         }
 
         //DELETE
-        public bool DeleterresourceWithName(string name)
+        public bool DeleteResourceWithName(string name)
         {
             try
             {
@@ -124,7 +124,7 @@ namespace WebServicesExamples.DAO
 
         //CRUD Playerresources
         //CREATE
-        public bool AddPlayerresource(uint plrId, uint resourceId, int quantity)
+        public bool AddPlayerResource(uint plrId, uint resourceId, int quantity)
         {
             try
             {
@@ -152,20 +152,21 @@ namespace WebServicesExamples.DAO
         }
 
         //RESEARCH
-        public uint GetresourceQuantByPlrIdRrcId(string name)
+        public int GetresourceQuantByPlrIdRsrcId(uint plrId, uint rsrcId)
         {
-            uint result = 0u;
+            int result = 0;
 
             try
             {
                 string query =
-                    "Select id " +
-                    "from resources " +
-                    "where name = @name";
+                    "Select quantity " +
+                    "from player_resources " +
+                    "where id_player = @plrId and id_resource = @rsrcId";
 
                 MySqlCommand cmd = new MySqlCommand(query, connection);
 
-                cmd.Parameters.AddWithValue("@name", name);
+                cmd.Parameters.AddWithValue("@plrId", plrId);
+                cmd.Parameters.AddWithValue("@rsrcId", rsrcId);
                 connection.Open();
 
                 using (MySqlDataReader reader = cmd.ExecuteReader())
@@ -174,19 +175,19 @@ namespace WebServicesExamples.DAO
                     {
                         while (reader.Read())
                         {
-                            result = reader.GetUInt32(0);
+                            result = reader.GetInt32(0);
                         }
                     }
                     catch
                     {
-                        System.Diagnostics.Debug.WriteLine("Failed to get the resource with name: " + name + " from the DB.");
+                        System.Diagnostics.Debug.WriteLine("Failed to get the resource quantity with player id: " + plrId + " and resource id: " + rsrcId + " from the DB.");
                     }
                 }
                 connection.Close();
             }
             catch//(Exception e)
             {
-                System.Diagnostics.Debug.WriteLine("Failed to create get resource request for name: " + name + ".");
+                System.Diagnostics.Debug.WriteLine("Failed to create get resource quantity for player id: " + plrId + " and resource id: " + rsrcId + " from the DB.");
                 connection.Close();
             }
 
@@ -194,58 +195,46 @@ namespace WebServicesExamples.DAO
         }
 
         //UPDATE
-        public uint UpdateresourceQuantByPlrIdRrcId(string name)
+        public bool UpdateResourceQuantByPlrIdRsrcId(uint plrId, uint rsrcId, int quantity)
         {
-            uint result = 0u;
-
             try
             {
-                string query =
-                    "Select id " +
-                    "from resources " +
-                    "where name = @name";
-
-                MySqlCommand cmd = new MySqlCommand(query, connection);
-
-                cmd.Parameters.AddWithValue("@name", name);
                 connection.Open();
 
-                using (MySqlDataReader reader = cmd.ExecuteReader())
-                {
-                    try
-                    {
-                        while (reader.Read())
-                        {
-                            result = reader.GetUInt32(0);
-                        }
-                    }
-                    catch
-                    {
-                        System.Diagnostics.Debug.WriteLine("Failed to get the resource with name: " + name + " from the DB.");
-                    }
-                }
-                connection.Close();
-            }
-            catch//(Exception e)
-            {
-                System.Diagnostics.Debug.WriteLine("Failed to create get resource request for name: " + name + ".");
-                connection.Close();
-            }
+                MySqlCommand cmd = connection.CreateCommand();
+                cmd.CommandText =
+                    "UPDATE player_resources " +
+                    "SET quantity = @quantity " +
+                    "WHERE id_player = @plrId and id_resource = @rsrcId";
+                cmd.Parameters.AddWithValue("@plrId", plrId);
+                cmd.Parameters.AddWithValue("@rsrcId", rsrcId);
+                cmd.Parameters.AddWithValue("@quantity", quantity);
 
-            return result;
+                cmd.ExecuteNonQuery();
+                connection.Close();
+                return true;
+            }
+            catch
+            {
+                System.Diagnostics.Debug.WriteLine("Failed to update resource quantity with player id: " + plrId + " and resource id: " + rsrcId + " from the DB.");
+                connection.Close();
+
+                return false;
+            }
         }
 
         //DELETE
-        public bool DeleterresourceByPlrIdRrcId(string name)
+        public bool DeleteResourceByPlrIdRsrcId(uint plrId, uint rsrcId)
         {
             try
             {
                 connection.Open();
                 MySqlCommand cmd = connection.CreateCommand();
                 cmd.CommandText =
-                    "Delete From resources " +
-                    "WHERE name = @name";
-                cmd.Parameters.AddWithValue("@name", name);
+                    "Delete From player_resources " +
+                    "WHERE id_player = @plrId and id_resource = @rsrcId";
+                cmd.Parameters.AddWithValue("@plrId", plrId);
+                cmd.Parameters.AddWithValue("@rsrcId", rsrcId);
                 cmd.ExecuteNonQuery();
                 connection.Close();
 
@@ -253,7 +242,7 @@ namespace WebServicesExamples.DAO
             }
             catch
             {
-                System.Diagnostics.Debug.WriteLine("Failed to delete resource with name: " + name + ".");
+                System.Diagnostics.Debug.WriteLine("Failed to delete resource quantity with player id: " + plrId + " and resource id: " + rsrcId + " from the DB.");
                 connection.Close();
 
                 return false;
