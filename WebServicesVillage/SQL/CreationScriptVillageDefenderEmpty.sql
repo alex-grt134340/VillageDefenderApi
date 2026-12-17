@@ -71,3 +71,10 @@ CREATE TABLE `player_resources` (
   CONSTRAINT `fk_player_resources_player_id` FOREIGN KEY (`id_player`) REFERENCES `players` (`id`) ON DELETE CASCADE,
   CONSTRAINT `fk_player_resources_resource_id` FOREIGN KEY (`id_resource`) REFERENCES `resources` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+/* Adding base resources */
+insert into resources (name) values ("wood");
+insert into resources (name) values ("stone");
+insert into resources (name) values ("gold");
+insert into resources (name) values ("food");
+insert into resources (name) values ("iron");
