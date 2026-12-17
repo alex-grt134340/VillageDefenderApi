@@ -20,7 +20,7 @@ namespace WebServicesExamples.Controllers
             Village result = VillageDAO.Instance.GetVillageById(playerId);
             if (result == null)
             {
-                return NotFound();
+                return Ok(null);
             }
             else
             {
@@ -35,7 +35,7 @@ namespace WebServicesExamples.Controllers
             List<Village> result = VillageDAO.Instance.GetVillageList();
             if (result == null)
             {
-                return NotFound();
+                return Ok(null);
             }
             else
             {

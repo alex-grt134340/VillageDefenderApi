@@ -20,7 +20,7 @@ namespace WebServicesExamples.Controllers
             Building result = BuildingDAO.Instance.GetBuildingById(buildingId);
             if (result == null)
             {
-                return NotFound();
+                return Ok(null);
             }
             else
             {
@@ -35,7 +35,7 @@ namespace WebServicesExamples.Controllers
             List<Building> result = BuildingDAO.Instance.GetBuildingsByVillageId(villageId);
             if (result == null)
             {
-                return NotFound();
+                return Ok(null);
             }
             else
             {

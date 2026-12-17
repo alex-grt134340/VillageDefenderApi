@@ -61,65 +61,65 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\LICENSE.txt
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.slim.min.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.slim.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.slim.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.min.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\LICENSE.md
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\jquery.validate.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\additional-methods.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\js\site.js
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\favicon.ico
-D:\Portfolio new version\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\css\site.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\css\site.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\favicon.ico
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\js\site.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\additional-methods.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery-validation\LICENSE.md
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.min.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.slim.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.slim.min.js
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\dist\jquery.slim.min.map
+D:\SVN\Eleves\sdouyere\GitHub\VillageDefenderApi\WebServicesVillage\WebServicesExamples\wwwroot\lib\jquery\LICENSE.txt

@@ -157,7 +157,7 @@ namespace WebServicesExamples.DAO
         //RESEARCH
         public int GetPlayerResourceByPlrIdRsrcId(PlayerResource playerResource)
         {
-            int result = 0;
+            int result = -1;
 
             try
             {

@@ -64,7 +64,7 @@ namespace WebServicesExamples.Controllers
                 }
             }
 
-            return NotFound(false);
+            return Ok(false);
             //return result;
         }
 
@@ -80,7 +80,7 @@ namespace WebServicesExamples.Controllers
                 return Ok(found);
             }
 
-            return NotFound();
+            return Ok(null);
         }
 
         [HttpPost]
@@ -97,7 +97,7 @@ namespace WebServicesExamples.Controllers
 
             if (found == null)
             {
-                return NotFound(found);
+                return Ok(null);
                 //return NotFound("This e-mail address or password isn't valid, please ensure your e-mail address or password is correct.");
             }
             else

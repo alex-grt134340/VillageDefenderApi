@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Portfolio new version\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj": {}
+    "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj": {}
   },
   "projects": {
-    "D:\\Portfolio new version\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj": {
+    "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Portfolio new version\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+        "projectUniqueName": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
         "projectName": "WebServicesExamples",
-        "projectPath": "D:\\Portfolio new version\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
-        "packagesPath": "C:\\Users\\Utilisateur\\.nuget\\packages\\",
-        "outputPath": "D:\\Portfolio new version\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\obj\\",
+        "projectPath": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\WebServicesExamples.csproj",
+        "packagesPath": "C:\\Users\\Etudiant1\\.nuget\\packages\\",
+        "outputPath": "D:\\SVN\\Eleves\\sdouyere\\GitHub\\VillageDefenderApi\\WebServicesVillage\\WebServicesExamples\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\Utilisateur\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Etudiant1\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -39,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -70,7 +76,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

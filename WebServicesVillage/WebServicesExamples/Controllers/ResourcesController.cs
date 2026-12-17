@@ -25,7 +25,8 @@ namespace WebServicesExamples.Controllers
         }
 
         //RESEARCH
-        [HttpGet]
+        //[HttpGet]
+        [HttpPost]
         [Route("/GetResourceId")]
         public IActionResult GetResourceId([FromBody] string resource)
         {
@@ -36,7 +37,7 @@ namespace WebServicesExamples.Controllers
                 return Ok(found);
             }
 
-            return NotFound();
+            return Ok(0u);
         }
 
         //DELETE
@@ -77,14 +78,14 @@ namespace WebServicesExamples.Controllers
         [Route("/GetPlayerResource")]
         public IActionResult GetPlayerResource([FromBody] PlayerResource playerResource)
         {
-            int? found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
+            int found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
 
-            if (found != null)
+            if (found != -1)
             {
                 return Ok(found);
             }
 
-            return NotFound(found);
+            return Ok(-1);
         }
 
         //UPDATE
