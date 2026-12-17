@@ -1,5 +1,6 @@
 ﻿using MySql.Data.MySqlClient;
 using WebServicesExamples.Models;
+using WebServicesExamples.Properties;
 
 namespace WebServicesExamples.DAO
 {
@@ -25,9 +26,10 @@ namespace WebServicesExamples.DAO
 
         PlayerDAO()
         {
-            //TODO Update here
-            string connectionString = "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root";
-            //string connectionString = "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
+            //string connectionString = "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root";
+            string connectionString = ServerProperties.Instance.islocalHost ? 
+                "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root" :
+                "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
             this.connection = new MySqlConnection(connectionString);
         }
 

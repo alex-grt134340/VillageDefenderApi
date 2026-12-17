@@ -1,5 +1,6 @@
 ﻿using MySql.Data.MySqlClient;
 using WebServicesExamples.Models;
+using WebServicesExamples.Properties;
 
 namespace WebServicesExamples.DAO
 {
@@ -24,7 +25,9 @@ namespace WebServicesExamples.DAO
         ResourcesDAO()
         {
             //TODO Change this if you want it working on your own pc
-            string connectionString = "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
+            string connectionString = ServerProperties.Instance.islocalHost ?
+                "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root" :
+                "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
             this.connection = new MySqlConnection(connectionString);
         }
 

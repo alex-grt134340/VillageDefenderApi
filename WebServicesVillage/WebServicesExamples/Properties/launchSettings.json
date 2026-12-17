@@ -8,8 +8,8 @@
       },
       "dotnetRunMessages": true,
       //TODO This was updated
-      //"applicationUrl": "http://10.0.7.61:5132"
-      "applicationUrl": "http://localhost:5132"
+      "applicationUrl": "http://10.0.7.61:5132"
+      //"applicationUrl": "http://localhost:5132"
     },
     "Container (Dockerfile)": {
       "commandName": "Docker",
