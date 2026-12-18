@@ -13,8 +13,8 @@ namespace WebServicesExamples.Controllers
         [Route("/PostResource")]
         public int PostResource([FromBody] string resource)
         {
-            uint? found = ResourcesDAO.Instance.GetResourceIdByName(resource);
-            if (found != null)
+            uint found = ResourcesDAO.Instance.GetResourceIdByName(resource);
+            if (found != 0u)
             {
                 return -1;
             }
@@ -30,9 +30,9 @@ namespace WebServicesExamples.Controllers
         [Route("/GetResourceId")]
         public IActionResult GetResourceId([FromBody] string resource)
         {
-            uint? found = ResourcesDAO.Instance.GetResourceIdByName(resource);
+            uint found = ResourcesDAO.Instance.GetResourceIdByName(resource);
 
-            if (found != null)
+            if (found != 0u)
             {
                 return Ok(found);
             }
@@ -45,9 +45,9 @@ namespace WebServicesExamples.Controllers
         [Route("/DeleteResource")]
         public int DeletePlayer([FromBody] string resource)
         {
-            uint? found = ResourcesDAO.Instance.GetResourceIdByName(resource);
+            uint found = ResourcesDAO.Instance.GetResourceIdByName(resource);
 
-            if (found != null)
+            if (found != 0u)
             {
                 return ResourcesDAO.Instance.DeleteResourceWithName(resource) ? 1 : 0;
             }
@@ -61,8 +61,8 @@ namespace WebServicesExamples.Controllers
         [Route("/PostPlayerResource")]
         public int PostPlayerResource([FromBody] PlayerResource playerResource)
         {
-            int? found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
-            if (found != null)
+            int found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
+            if (found != -1)
             {
                 return -1;
             }
@@ -93,9 +93,9 @@ namespace WebServicesExamples.Controllers
         [Route("/PutPlayerResource")]
         public int PutPlayerResource([FromBody] PlayerResource playerResource)
         {
-            int? found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
+            int found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
 
-            if (found != null)
+            if (found != -1)
             {
                 return ResourcesDAO.Instance.UpdatePlayerResourceByPlrIdRsrcId(playerResource) ? 1 : 0;
             }
@@ -110,9 +110,9 @@ namespace WebServicesExamples.Controllers
         [Route("/DeletePlayerResource")]
         public int DeletePlayerResource([FromBody] PlayerResource playerResource)
         {
-            int? found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
+            int found = ResourcesDAO.Instance.GetPlayerResourceByPlrIdRsrcId(playerResource);
 
-            if (found != null)
+            if (found != -1)
             {
                 return ResourcesDAO.Instance.DeletePlayerResourceByPlrIdRsrcId(playerResource) ? 1 : 0;
             }
