@@ -20,5 +20,6 @@ namespace WebServicesExamples.Properties
 
         //TODO CHANGE THIS TO USE LOCAL HOST AND CHANGE LAUNCHSETTINGS TOO
         public bool islocalHost = false;
+        public string sqlServer = "10.0.7.91";
     }
 }

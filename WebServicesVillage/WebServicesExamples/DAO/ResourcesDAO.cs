@@ -24,10 +24,10 @@ namespace WebServicesExamples.DAO
 
         ResourcesDAO()
         {
-            //TODO Change this if you want it working on your own pc
+            string _sqlServer = ServerProperties.Instance.sqlServer;
             string connectionString = ServerProperties.Instance.islocalHost ?
                 "SERVER=localhost; DATABASE=villagedefender; UID=root; PASSWORD=root" :
-                "SERVER=10.0.7.91; DATABASE=villagedefender; UID=root; PASSWORD=root";
+                "SERVER=" + _sqlServer + "; DATABASE=villagedefender; UID=root; PASSWORD=root";
             this.connection = new MySqlConnection(connectionString);
         }
 
